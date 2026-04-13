@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: http://alifestory.xyz/emotionalhealing/sitemap.xml

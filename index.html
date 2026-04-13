@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>心情疗愈小站 | 心理自助资源导航</title>
+  <meta
+    name="description"
+    content="围绕 ADHD、自闭症、CPTSD 整理基础认识、视频资源、常见问题、自助工具与学习地图的纯前端心理自助资源导航页"
+  >
+  <meta name="theme-color" content="#f5efe6">
+  <meta property="og:title" content="心情疗愈小站 | 心理自助资源导航">
+  <meta
+    property="og:description"
+    content="把复杂的心理信息整理成可以开始理解的路径，围绕 ADHD、自闭症、CPTSD 搭建一个对普通人更友好的入口"
+  >
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html">心情疗愈小站</a>
+      <nav class="site-nav">
+        <a href="#topics">主题</a>
+        <a href="#videos">视频</a>
+        <a href="#faq">常见问题</a>
+        <a href="#tools">工具</a>
+        <a href="#resources">资源</a>
+        <a href="#map">地图</a>
+      </nav>
+    </header>
+
+    <main id="top">
+	  <!--
+      <section class="hero reveal">
+        <div class="hero-copy">
+          <p class="eyebrow">心理自助资源导航</p>
+          <h3>把复杂的心理信息，整理成可以开始理解的路径</h3>
+          <p class="hero-text">
+            围绕 ADHD、自闭症、CPTSD，整理基础认识、视频资源、常见问题、自助工具与学习地图，
+            做一个对普通人更友好的心理资源入口
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#topics">开始浏览</a>
+            <a class="button ghost" href="#resources">查看可信资源</a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <div class="glass-card card-large">
+            <span class="card-label">从这里开始</span>
+            <h3>当注意力、感官压力与创伤反应交织时，先从理解开始</h3>
+            <ul class="mini-list">
+              <li>主题导航</li>
+              <li>视频精选</li>
+              <li>高频问题</li>
+              <li>轻量自助工具</li>
+            </ul>
+          </div>
+          <div class="floating-note note-a">ADHD</div>
+          <div class="floating-note note-b">自闭症</div>
+          <div class="floating-note note-c">CPTSD</div>
+        </div>
+      </section>-->
+
+      <section class="support-banner reveal">
+        <div>
+          <p class="eyebrow">紧急支持</p>
+          <h3>如果你正处在危机或强烈痛苦中，先找真人支持，而不是继续刷信息</h3>
+        </div>
+        <div class="support-actions">
+          <a class="button primary" target="_blank" rel="noopener noreferrer">12356</a>
+          <p>国家卫健委设立的全国性公益热线</p>
+        </div>
+      </section>
+
+      <section class="section reveal" id="topics">
+        <div class="section-heading">
+          <p class="eyebrow">三大主题</p>
+        </div>
+        <div class="topic-grid">
+          <article class="topic-card">
+            <span class="topic-tag">ADHD</span>
+            <h3>拖延、启动困难、时间盲与情绪起伏</h3>
+            <p>它不只是“不专心”，也和执行功能、动力系统、奖励反馈有关</p>
+            <ul>
+              <li>先看：基础科普</li>
+              <li>再看：学习工作策略</li>
+              <li>延伸：情绪调节与生活结构</li>
+            </ul>
+            <a class="inline-link" href="adhd.html">进入 ADHD 专题页</a>
+          </article>
+          <article class="topic-card">
+            <span class="topic-tag">自闭症</span>
+            <h3>感官过载、社交疲劳、社交伪装与固定日程</h3>
+            <p>核心不只是社交差异，也涉及感知方式、能量消耗和环境适配</p>
+            <ul>
+              <li>先看：谱系理解</li>
+              <li>再看：感官体验与社交伪装</li>
+              <li>延伸：生活与工作适配</li>
+            </ul>
+            <a class="inline-link" href="autism.html">进入自闭症专题页</a>
+          </article>
+          <article class="topic-card">
+            <span class="topic-tag">CPTSD</span>
+            <h3>情绪闪回、高警觉、羞耻感与关系困难</h3>
+            <p>复杂创伤常常以长期的身体反应、情绪模式和关系防御的形式出现</p>
+            <ul>
+              <li>先看：创伤机制</li>
+              <li>再看：安全感训练</li>
+              <li>延伸：日常恢复与边界建立</li>
+            </ul>
+            <a class="inline-link" href="cptsd.html">进入 CPTSD 专题页</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">资源入口</p>
+        </div>
+        <div class="resource-grid">
+          <article class="resource-card"><h3>视频精选</h3><p>从基础科普、机制解释到生活应对，先快速建立理解</p></article>
+          <article class="resource-card"><h3>高频问题</h3><p>从“我为什么会这样”进入，比从概念定义进入更自然</p></article>
+          <article class="resource-card"><h3>自助工具</h3><p>当下能用的小步骤，比宏大的建议更容易落地</p></article>
+          <article class="resource-card"><h3>可信资源</h3><p>优先放官方机构和长期稳定的教育型来源，减少误导信息</p></article>
+          <article class="resource-card"><h3>学习路径</h3><p>从基础心理、问题理解到治疗方法，形成整体地图</p></article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="videos">
+        <div class="section-heading">
+          <p class="eyebrow">精选视频</p>
+        </div>
+        <div class="video-grid">
+          <article class="video-card"><span>ADHD</span><h3>认识 ADHD</h3><p>基础定义、常见误解、执行功能</p></article>
+          <article class="video-card"><span>ADHD</span><h3>为什么总是开始不了</h3><p>动力、奖励系统、任务启动困难</p></article>
+          <article class="video-card"><span>ADHD</span><h3>把生活变得可执行</h3><p>任务拆解、时间管理、情绪稳定</p></article>
+          <article class="video-card"><span>自闭症</span><h3>什么是谱系</h3><p>理解谱系差异，而不是寻找单一标签</p></article>
+          <article class="video-card"><span>自闭症</span><h3>感官过载与社交伪装</h3><p>理解为什么环境和社交会让人耗尽</p></article>
+          <article class="video-card"><span>自闭症</span><h3>学习与工作适配</h3><p>日程、能量、沟通与环境调整</p></article>
+          <article class="video-card"><span>CPTSD</span><h3>什么是复杂性创伤</h3><p>长期影响、关系模式与神经系统反应</p></article>
+          <article class="video-card"><span>CPTSD</span><h3>情绪闪回如何发生</h3><p>触发、高警觉、身体记忆与防御反应</p></article>
+          <article class="video-card"><span>CPTSD</span><h3>恢复的日常工具</h3><p>回到当下练习、自我调节、安全感训练</p></article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="faq">
+        <div class="section-heading">
+          <p class="eyebrow">常见问题</p>
+        </div>
+        <div class="faq-tabs" role="tablist" aria-label="常见问题分类">
+          <button class="tab-button active" type="button" data-tab="adhd">ADHD</button>
+          <button class="tab-button" type="button" data-tab="autism">自闭症</button>
+          <button class="tab-button" type="button" data-tab="cptsd">CPTSD</button>
+        </div>
+
+        <div class="faq-panel active" data-panel="adhd">
+          <details open><summary>为什么我明明知道要做什么，却开始不了？</summary><p>这常常不只是意志力问题，也和任务启动、奖励反馈、时间感和情绪负担有关把任务缩小到“下一步最小动作”，通常比要求自己立刻完成整件事更有效</p></details>
+          <details><summary>为什么 ADHD 会让我特别难管理时间？</summary><p>许多人会经历时间盲，对“还剩多久”和“现在该开始了”缺乏稳定感受外部化时间，例如计时器、可视化日程和明确起止点，通常会比抽象计划更有帮助</p></details>
+          <details><summary>为什么我经常计划很多，执行很少？</summary><p>计划本身会带来短暂控制感，但执行需要持续的启动、切换和反馈系统支持降低计划复杂度、减少并行目标，通常比继续加方法更重要</p></details>
+          <details><summary>ADHD 和懒惰到底有什么区别？</summary><p>懒惰通常被理解为不想做，而 ADHD 更常见的是想做、也在意，却卡在开始、组织、维持和收尾这些环节差别不在道德判断，而在功能机制</p></details>
+        </div>
+
+        <div class="faq-panel" data-panel="autism">
+          <details open><summary>为什么变化会让我异常疲惫？</summary><p>对很多自闭症谱系个体来说，稳定结构能减少预测成本变化意味着要重新处理感官、社交和执行安排，因此会明显消耗能量</p></details>
+          <details><summary>感官过载时到底发生了什么？</summary><p>声音、光线、触感、人群或信息量都可能超出系统处理阈值，导致身体和情绪同时紧绷优先减少刺激、离开现场或恢复固定节律，比强撑更重要</p></details>
+          <details><summary>社交伪装为什么会这么消耗？</summary><p>社交伪装通常意味着持续监控自己、模仿社交规则并压抑自然反应它可能帮助短时适应环境，但长期会带来疲惫、空心感和自我断裂感</p></details>
+          <details><summary>自闭症成年人如何适应工作环境？</summary><p>关键往往不是“更努力社交”，而是减少不必要刺激、明确沟通方式、建立可预测的工作流程，并给恢复精力留出真实空间</p></details>
+        </div>
+
+        <div class="faq-panel" data-panel="cptsd">
+          <details open><summary>什么是情绪闪回？</summary><p>情绪闪回不一定像电影回放，更常见的是突然被强烈羞耻、恐惧、无助或危机感淹没，像身体先回到了过去先稳定当下，再去理解触发，通常更安全</p></details>
+          <details><summary>为什么童年创伤会影响成年关系？</summary><p>早期关系经验会塑造安全感、边界感和对亲密的预期如果过去长期处在不稳定或伤害性环境里，成年后的关系就更容易触发防御模式</p></details>
+          <details><summary>为什么我总是高度警觉或过度讨好？</summary><p>这是常见的生存策略高警觉帮助你提前发现风险，讨好帮助你减少冲突它们在过去可能有用，但在现在未必还适合，因此需要慢慢练习新的安全感来源</p></details>
+          <details><summary>创伤恢复为什么常常不是线性的？</summary><p>恢复通常不是一直变好，而是逐步建立稳定区间波动不代表失败，更常见的是系统在尝试用新的方式处理旧反应</p></details>
+        </div>
+      </section>
+
+      <section class="section reveal" id="tools">
+        <div class="section-heading">
+          <p class="eyebrow">自助工具</p>
+        </div>
+        <div class="tool-grid">
+          <article class="tool-card">
+            <h3>情绪记录卡</h3>
+            <label for="emotion-input">我现在主要感觉到什么？</label>
+            <textarea id="emotion-input" placeholder="例如：焦躁、空心、疲惫、紧绷"></textarea>
+            <label for="body-input">身体哪里最明显？</label>
+            <textarea id="body-input" placeholder="例如：胸口、肩膀、胃部"></textarea>
+          </article>
+          <article class="tool-card">
+            <h3>任务拆解卡</h3>
+            <label for="task-input">我卡住的事情是什么？</label>
+            <textarea id="task-input" placeholder="例如：写邮件、开始学习、整理房间"></textarea>
+            <label for="step-input">下一步最小动作是什么？</label>
+            <textarea id="step-input" placeholder="例如：先打开文档，只写标题"></textarea>
+          </article>
+          <article class="tool-card steps-card">
+            <h3>稳定自己</h3>
+            <ol>
+              <li>看见 5 个东西</li>
+              <li>听见 4 个声音</li>
+              <li>感受脚底和椅子</li>
+              <li>做一次缓慢呼吸</li>
+              <li>提醒自己：我现在在这里</li>
+            </ol>
+            <p class="save-status" id="save-status" aria-live="polite"></p>
+          </article>
+        </div>
+        <div class="tool-actions-row">
+          <p class="section-note">这些内容用于帮助整理和安顿自己，不替代专业诊断、治疗或危机干预</p>
+          <button class="button primary small" type="button" id="save-tools">保存记录</button>
+        </div>
+      </section>
+
+      <section class="section reveal" id="resources">
+        <div class="section-heading">
+          <p class="eyebrow">可信资源</p>
+        </div>
+        <div class="trusted-grid">
+          <article class="trusted-card"><span class="resource-kind">官方机构</span><h3>NIMH ADHD 指南</h3><p>补充 ADHD 的基础定义、症状与常见治疗方式</p><a href="https://www.nimh.nih.gov/health/publications/attention-deficit-hyperactivity-disorder-what-you-need-to-know" target="_blank" rel="noopener noreferrer">查看官方资料</a></article>
+          <article class="trusted-card"><span class="resource-kind">官方机构</span><h3>NIMH 自闭症资料</h3><p>自闭症相关资料</p><a href="https://www.nimh.nih.gov/health/publications/autism-spectrum-disorder" target="_blank" rel="noopener noreferrer">查看官方资料</a></article>
+          <article class="trusted-card"><span class="resource-kind">官方机构</span><h3>NIMH PTSD 资料</h3><p>PTSD 官方科普</p><a href="https://www.nimh.nih.gov/health/publications/post-traumatic-stress-disorder-ptsd" target="_blank" rel="noopener noreferrer">查看官方资料</a></article>
+          <article class="trusted-card"><span class="resource-kind">支持组织</span><h3>CHADD</h3><p>长期稳定的 ADHD 教育与支持组织</p><a href="https://chadd.org/understanding-adhd/" target="_blank" rel="noopener noreferrer">进入 ADHD 资源</a></article>
+          <article class="trusted-card"><span class="resource-kind">机构资源</span><h3>儿童心理研究所</h3><p>ADHD、自闭症、创伤延伸阅读入口</p><a href="https://childmind.org/resources/" target="_blank" rel="noopener noreferrer">查看资源中心</a></article>
+          <article class="trusted-card"><span class="resource-kind">危机支持</span><h3>12356</h3><p>国家卫健委设立的全国性公益热线</p><a href="https://ncmhc.org.cn/channel/newsinfo/7902" target="_blank" rel="noopener noreferrer">查看支持渠道</a></article>
+        </div>
+
+        <div class="channel-strip">
+          <article class="channel-card"><h3>Russell Barkley</h3><p>ADHD研究和事实表</p><a href="https://www.russellbarkley.org/" target="_blank" rel="noopener noreferrer">访问官网</a></article>
+          <article class="channel-card"><h3>Therapy in a Nutshell</h3><p>情绪处理与回到当下练习</p><a href="https://therapyinanutshell.com/" target="_blank" rel="noopener noreferrer">访问官网</a></article>
+          <article class="channel-card"><h3>Patrick Teahan</h3><p>童年创伤和关系模式</p><a href="https://www.patrickteahantherapy.com/" target="_blank" rel="noopener noreferrer">访问官网</a></article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="map">
+        <div class="section-heading">
+          <p class="eyebrow">心理学知识地图</p>
+        </div>
+        <div class="map-timeline">
+          <article class="map-node"><h3>基础心理</h3><p>注意、记忆、情绪、动机、决策</p></article>
+          <article class="map-node"><h3>人格与发展</h3><p>依恋、自我概念、成长路径、人格差异</p></article>
+          <article class="map-node"><h3>社会心理</h3><p>群体影响、关系模式、社会认知</p></article>
+          <article class="map-node"><h3>神经科学</h3><p>大脑结构、神经递质、压力系统、调节机制</p></article>
+          <article class="map-node"><h3>心理问题</h3><p>ADHD、自闭症、焦虑、抑郁、创伤</p></article>
+          <article class="map-node"><h3>心理治疗</h3><p>CBT、ACT、DBT、EMDR、正念相关方法</p></article>
+          <article class="map-node"><h3>心理成长</h3><p>自我接纳、行为改变、意义、幸福、关系修复</p></article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">推荐阅读</p>
+        </div>
+        <div class="book-grid">
+          <article class="book-card"><span>ADHD</span><h3>Driven to Distraction</h3><p>适合作为成人 ADHD 的经典入门书之一</p></article>
+          <article class="book-card"><span>ADHD</span><h3>ADHD 2.0</h3><p>更适合现代读者快速建立基础理解</p></article>
+          <article class="book-card"><span>ADHD</span><h3>Taking Charge of Adult ADHD</h3><p>偏向实用操作，适合希望改善日常功能的人</p></article>
+          <article class="book-card"><span>自闭症</span><h3>NeuroTribes</h3><p>帮助理解自闭症历史、谱系视角与社会语境</p></article>
+          <article class="book-card"><span>自闭症</span><h3>Uniquely Human</h3><p>更强调人的经验，而不是只看症状列表</p></article>
+          <article class="book-card"><span>自闭症</span><h3>The Autistic Brain</h3><p>连接科学解释与个体经验的代表性读物</p></article>
+          <article class="book-card"><span>CPTSD</span><h3>The Body Keeps the Score</h3><p>帮助理解创伤如何储存在身体与神经系统中</p></article>
+          <article class="book-card"><span>CPTSD</span><h3>Complex PTSD: From Surviving to Thriving</h3><p>许多人会从中获得对情绪闪回和羞耻感的认识</p></article>
+          <article class="book-card"><span>CPTSD</span><h3>Trauma and Recovery</h3><p>理解创伤与恢复历程的重要基础书籍</p></article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <div class="section-heading">
+          <p class="eyebrow">专题页</p>
+        </div>
+        <div class="launch-grid">
+          <article class="launch-card"><h3>ADHD 专题</h3><ul><li>认识 ADHD 的核心机制</li><li>常见困扰与误区</li><li>学习和工作建议</li></ul><a class="inline-link" href="adhd.html">打开 ADHD 页面</a></article>
+          <article class="launch-card"><h3>自闭症专题</h3><ul><li>谱系理解与社交伪装</li><li>感官过载和社交疲劳</li><li>环境适配与恢复节律</li></ul><a class="inline-link" href="autism.html">打开自闭症页面</a></article>
+          <article class="launch-card"><h3>CPTSD 专题</h3><ul><li>创伤模式与情绪闪回</li><li>安全感与关系边界</li><li>恢复中的日常实践</li></ul><a class="inline-link" href="cptsd.html">打开 CPTSD 页面</a></article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <h2>关于这个页面</h2>
+        <p>这是一个面向普通用户的心理资源导航页，内容根据目录下 PDF 中整理出的主题结构重新编排，并补充了更适合公开站点使用的外部资源入口</p>
+      </div>
+      <div>
+        <h2>使用提醒</h2>
+        <p>内容用于科普、整理与自助参考，不替代临床诊断、治疗或危机干预如果你正处在急性风险中，请优先联系本地专业支持与紧急援助资源</p>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
